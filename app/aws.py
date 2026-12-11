@@ -17,7 +17,7 @@ def client(service):
                        aws_secret_access_key=s.aws_secret_access_key)
        
     return boto3.client(service, **options)
-
+ 
 
 @trace("embed")
 def embed(text):
